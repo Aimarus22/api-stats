@@ -1,4 +1,4 @@
-# api-stat
+# api-stats
 
 Zero-dependency Python script (`api-stats.py`) to audit and reproduce all descriptive statistics, regional/provincial summaries, and spatial coverage metrics (km²) for the dataset:
 
@@ -13,10 +13,10 @@ Zero-dependency Python script (`api-stats.py`) to audit and reproduce all descri
 ## Usage
 ```bash
 # Full run (statistics + online Eurostat GISCO km² calculation)
-python3 api-stats.py --csv ROLLAN_Api_Baseline_v5-1.csv
+python3 api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv # Remember to change the name if the version is diferent
 
 # Offline mode (statistics and integrity checks only)
-python3 api-stats.py --csv ROLLAN_Api_Baseline_v5-1.csv --skip-spatial
+python3 api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv --skip-spatial
 ```
 
 Outputs are written to `outputs/` (`readme_stats_report_termux.txt`, `summary_by_province_termux.csv`, and `summary_by_region_termux.csv`).
