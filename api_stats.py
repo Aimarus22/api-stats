@@ -26,7 +26,7 @@ Online Spatial Data Source (for area in km²):
     - Catalog:  https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units
     - Endpoint: https://gisco-services.ec.europa.eu/distribution/v2/lau/geojson/LAU_RG_01M_2024_3035.geojson
 
-# Change the name if the version is another 
+# Change the name if the version is different 
 
 Usage in Termux:
     python generate_readme_stats_termux.py --csv ROLLAN_Api_Baseline_v5-1.csv
