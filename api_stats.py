@@ -29,8 +29,8 @@ Online Spatial Data Source (for area in km²):
 # Change the name if the version is different 
 
 Usage in Termux:
-    python generate_readme_stats_termux.py --csv ROLLAN_Api_Baseline_v5-1.csv
-    python generate_readme_stats_termux.py --csv ROLLAN_Api_Baseline_v5-1.csv --skip-spatial
+    python api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv
+    python api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv --skip-spatial
 """
 
 from __future__ import annotations
