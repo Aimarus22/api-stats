@@ -1,6 +1,6 @@
 # api-stats
 
-Zero-dependency Python script (`api-stats.py`) to audit and reproduce all descriptive statistics, regional/provincial summaries, and spatial coverage metrics (km²) for the dataset:
+Zero-dependency Python script (`api_stats.py`) to audit and reproduce all descriptive statistics, regional/provincial summaries, and spatial coverage metrics (km²) for the dataset:
 
 > **Historical distribution of managed honeybee colonies (*Apis mellifera*) in 18th-century Spain: A standardized dataset** (Catastro de Ensenada, 1750–1756)  
 > Zenodo DOI: [https://doi.org/10.5281/zenodo.23620650](https://doi.org/10.5281/zenodo.23620650)
