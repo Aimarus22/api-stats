@@ -13,7 +13,7 @@ Zero-dependency Python script (`api_stats.py`) to audit and reproduce all descri
 ## Usage
 ```bash
 # Full run (statistics + online Eurostat GISCO km² calculation)
-python3 api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv # Remember to change the name if the version is diferent
+python3 api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv # Remember to change the name if the version is different
 
 # Offline mode (statistics and integrity checks only)
 python3 api_stats.py --csv ROLLAN_Api_Baseline_v5-1.csv --skip-spatial
